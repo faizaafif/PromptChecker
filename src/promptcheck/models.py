@@ -39,6 +39,8 @@ class EvalResult:
 class TestResult:
     """The combined result of running and evaluating one test case."""
 
+    __test__ = False  # Tell pytest this is not a test class.
+
     test_name: str
     prompt: str
     provider_result: ProviderResult
