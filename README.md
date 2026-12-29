@@ -32,6 +32,8 @@ python -m pip install -e ".[dev]"
 The `dev` extra includes everything the Ollama provider needs. To use Ollama without the test tools, install `".[ollama]"` instead.
 
 ## Usage
+Installing PromptCheck also adds a `promptcheck` command, so `promptcheck run ...` works the same as `python -m promptcheck run ...` while the environment is active.
+
 ### Run a suite
 ```powershell
 python -m promptcheck run examples/basic-suite.yaml
