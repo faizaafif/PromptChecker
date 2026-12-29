@@ -16,6 +16,9 @@ dependencies = [
   "PyYAML>=6.0",
 ]
 
+[project.scripts]
+promptcheck = "promptcheck.cli:main"
+
 [project.optional-dependencies]
 ollama = [
   "requests>=2.28",
