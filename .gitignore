@@ -1,2 +1,11 @@
 PromptCheck_Master_Prompt_From_Scratch.md
 status.md
+
+# Virtual environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
